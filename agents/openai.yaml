@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 设计规范六选一"
+  short_description: "选择并应用六套官方 UI 设计规范之一，沿用当前设计的选择，随时查阅原文。"
+  default_prompt: "使用 $ui-design-systems 帮我选择并应用一套界面设计规范。"
